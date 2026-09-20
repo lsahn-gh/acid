@@ -1,6 +1,9 @@
 local o = vim.opt
 local g = vim.g
 
+-- global
+g.editorconfig      = false
+
 -- basic
 o.termguicolors     = true
 o.number            = true
@@ -11,6 +14,7 @@ o.completeopt       = "menu,menuone,noselect"
 o.expandtab     = true          -- set et
 o.smarttab      = true
 o.shiftwidth    = 4             -- set shiftwidth=4
+o.softtabstop   = 4
 o.tabstop       = 4
 o.number        = true          -- set nu
 
